@@ -75,7 +75,7 @@ def render_chat_tree(messages, primary_color, background_color, secondary_backgr
                 css_style += f"""
                 <div class="reply-container">
                     <div class="reply-bubble">
-                        <div class="bubble-label">Reply</div>
+                        <div class="bubble-label">Branched Topic</div>
                         <p class="bubble-text">{sub_node['content']}</p>
                     </div>
                 </div>
