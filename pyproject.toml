@@ -1,0 +1,20 @@
+[project]
+name = "bifurcated-chatbot"
+version = "0.1.0"
+description = "An AI chatbot with bifurcated context management system that allows users to branch conversations into isolated sub-topics while preserving parent context"
+authors = [
+    {name = "Chikamso Chidi-Akoma",email = "chikamsochidiakoma@gmail.com"}
+]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "streamlit (>=1.58.0,<2.0.0)",
+    "groq (>=1.5.0,<2.0.0)",
+    "python-dotenv (>=1.2.2,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
